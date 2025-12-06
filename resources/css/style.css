@@ -1,0 +1,45 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    display: block;
+    font-size: 100px;
+    font-weight: bold;
+    text-align: center;
+    color: khaki;
+    background-image: url('../images/background-image.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 120px;
+}
+
+h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: white;
+    display: block;
+}
+
+span {
+    font-weight: bold;
+    display: block;
+    margin-top: 20px;
+}
+
+img {
+    display: block;
+}
+
+.product-1 {
+    background-color: mediumspringgreen;
+}
+
+.product-2 {
+    background-color: lightcoral;
+}
+
+.product-3 {
+    background-color: skyblue;
+}
